@@ -1,1 +1,1 @@
-Hi!
+Hola, esta es la wiki de foro-fie, aquí vamos a especificar como esperamos nosotros que se estará formando el proyecto.
